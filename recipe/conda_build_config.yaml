@@ -1,0 +1,60 @@
+channel_sources:
+  - conda-forge
+channel_targets:
+  - tiledb main
+
+# Only build for Python 3.9
+python:
+  - 3.9.* *_cpython
+python_impl:
+  - cpython
+is_python_min:
+  - true
+
+# build exactly what we need for TileDB Cloud
+brotli:
+  - 1.0
+bzip2:
+  - 1
+c_blosc2:
+  - 2.12
+c_compiler_version:
+  - 14
+cxx_compiler_version:
+  - 14
+giflib:
+  - 5.2
+lcms2:
+  - 2
+lerc:
+  - 4
+libaec:
+  - 1
+libavif:
+  - 0.11
+libdeflate:
+  - 1.17
+liblzma_devel:
+  - 5
+libpng:
+  - 1.6
+libtiff:
+  - 4.5
+libwebp:
+  - 1
+lz4_c:
+  - 1.9
+numpy:
+  - 1.26
+openjpeg:
+  - 2
+snappy:
+  - 1.1
+zfp:
+  - 1.0
+zlib:
+  - 1.3
+zlib_ng:
+  - 1.0
+zstd:
+  - 1.5
