@@ -35,7 +35,7 @@ libavif:
 libdeflate:
 - '1.17'
 libjpeg_turbo:
-- '3'
+- '2'
 liblzma_devel:
 - '5'
 libpng:
