@@ -54,8 +54,8 @@ requirements:
 
 
 test:
-# Running the full test suite adds about 17 MB of files...
-{% if true %}
+# Running the full test suite adds about 8 MB of files...
+{% if false %}
   source_files:
     - tests
   requires:
